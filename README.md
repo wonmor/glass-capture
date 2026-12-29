@@ -47,7 +47,7 @@ Then open **Glass Capture**, check it says *Glass connected*, and press **● St
 
 - The Glass display turns off when you're not wearing it; the screen recording will be black during that time.
 - Pressing the Glass camera button while recording takes over the camera and interrupts `camera.mp4`.
-- While the laptop camera is recording, nothing else (e.g. Howdy face unlock) can use it.
+- While the laptop camera is recording, nothing else can use it.
 - If the USB cable is unplugged mid-recording, camera and mic keep recording on the Glass; the screen recording resumes when it's plugged back in.
 - Long sessions make Glass hot; the OS may stop the camera if it overheats. Errors are shown in the window.
 - A hidden `.session.json` in each folder records start times of each stream for syncing.
